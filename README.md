@@ -58,8 +58,5 @@ The drivers were tested with small GPIO, SPI and I2C programs (not included) on 
 
 ## Limitations
 
-- I2C clock calculation supports HSI and HSE (8 MHz), not PLL
-- No I2C slave mode, and SPI slave mode is not tested
-- I2C interrupt mode has no "finished" callback, check `TxRxState == I2C_READY`
-- SPI interrupt mode does not handle MODF, CRC or frame errors
+- I2C works as master only, and not with the PLL clock
 - Polling functions have no timeout
